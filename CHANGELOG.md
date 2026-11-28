@@ -4,6 +4,14 @@ Every published version, newest first. This file is on the publish
 allow-list, so it travels with the package: it is the only thing a
 consumer deciding whether to upgrade can read.
 
+## 0.2.1 — 2026-11-28
+
+### Changed
+
+- The dependency range of calendar-nv is `^0.3.0`, which resolves to calendar-nv 0.3.0. The range `^0.2.0` resolved to calendar-nv 0.2.1, whose functions carry no `@tier`, so an embedded-tier project that held asn1-nv checked them at its own tier and reported 245 findings; calendar-nv 0.3.0 gives every function a tier. calendar-nv 0.3.0 changes no public signature and no answer, and no line of this package changed.
+
+This release requires novo 0.23.0 or later.
+
 ## 0.2.0 — 2026-11-03
 
 ### Fixed

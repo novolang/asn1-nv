@@ -3,6 +3,6 @@
 [calendar-nv]
 source = "registry"
 url = "https://registry.novo-lang.org"
-req = "^0.2.0"
-version = "0.2.1"
-hash = "c81b54f47ee0efd44548a81c1427880e4a001e3133333b268b8d331ccd480e42"
+req = "^0.3.0"
+version = "0.3.0"
+hash = "884359d15d95c11c627871461e8bcdc0cbe799a79f8d81909f7e13c6630a5a6a"

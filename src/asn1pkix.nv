@@ -555,9 +555,7 @@ pub fn attribute_value(n: AsnName, o: AsnOid) -> ?Str []
 // says so.
 pub @tier(app)
 fn names_encode_equal(src_a: Bytes, a: AsnName, src_b: Bytes, b: AsnName) -> Bool []
-    let x = bytes.to_hex(asn1read.span_bytes(src_a, a.span))
-    let y = bytes.to_hex(asn1read.span_bytes(src_b, b.span))
-    x == y
+    asn1read.span_bytes(src_a, a.span) == asn1read.span_bytes(src_b, b.span)
 
 // ── writing ─────────────────────────────────────────────────────────
 

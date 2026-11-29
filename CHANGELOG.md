@@ -4,6 +4,12 @@ Every published version, newest first. This file is on the publish
 allow-list, so it travels with the package: it is the only thing a
 consumer deciding whether to upgrade can read.
 
+## 0.2.2 — 2026-11-29
+
+### Changed
+
+- `asn1pkix.names_encode_equal` compares the two name spans as `Bytes` with `==` in place of comparing their hexadecimal strings. No signature or answer changes. The dependency range of calendar-nv is `^0.3.1`. The `novo` floor is `>= 0.26.3`.
+
 ## 0.2.1 — 2026-11-28
 
 ### Changed

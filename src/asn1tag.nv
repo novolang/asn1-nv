@@ -222,7 +222,7 @@ pub @tier(embedded)
 fn length_len(len: Int) -> Int []
     if len < 128
         return 1
-    1 + groups8(len)
+    1 + (bits.bit_len(len) + 7) / 8
 
 // The whole header's length for this tag number and content length:
 // the identifier plus the length octets.
@@ -482,15 +482,6 @@ fn groups7(v: Int) -> Int []
     var n = 1
     for k in 1..10
         if (v >> (7 * k)) > 0
-            n = k + 1
-    n
-
-// How many bytes `v` occupies base 256: at least one.
-@tier(embedded)
-fn groups8(v: Int) -> Int []
-    var n = 1
-    for k in 1..8
-        if (v >> (8 * k)) > 0
             n = k + 1
     n
 

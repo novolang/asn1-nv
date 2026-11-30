@@ -4,6 +4,12 @@ Every published version, newest first. This file is on the publish
 allow-list, so it travels with the package: it is the only thing a
 consumer deciding whether to upgrade can read.
 
+## 0.2.3 — 2026-11-30
+
+### Changed
+
+- `asn1tag.length_len` counts the bytes of a long-form length with `bits.bit_len` in place of the private seven-step loop `groups8`, which is removed. No signature or answer changes. The `novo` floor is `>= 0.26.7`, whose `bits.bit_len` links no larger than the loop on a device.
+
 ## 0.2.2 — 2026-11-29
 
 ### Changed
